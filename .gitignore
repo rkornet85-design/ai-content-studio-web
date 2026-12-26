@@ -1,0 +1,5 @@
+*.dpapi
+*.key
+client_secret*
+*.env
+*.mp4
