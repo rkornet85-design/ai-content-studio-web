@@ -13,26 +13,28 @@
 <main>
 <h1>Privacy Policy</h1>
 <p class="dim">Last changed: 27 December 2026</p>
-<p>AI Content Studio is a personal, non-commercial program (“the program”). It runs on the computer of its owner, who is also its only user. This page explains which data it uses.</p>
+<p>AI Content Studio (“the program”) runs on the computer of its owner, a video creator who is also its only user. It is made for private use by its owner and is not offered to others: there is no service to sign up for. This page explains which data the program uses. At this moment no account is linked: linking and uploading are switched off until a security review of the program is finished.</p>
 <h2>YouTube API Services</h2>
 <p>The program uses YouTube API Services. By linking a YouTube channel, the user agrees to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's own handling of data is described in the <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a>.</p>
 <h2>What is used and why</h2>
 <div class="table"><table><thead><tr><th>Data</th><th>Purpose</th><th>Kept for</th></tr></thead><tbody>
 <tr><td>Public YouTube videos: title, channel name, address, date, length, public counts</td><td>Research into subjects</td><td>At most 29 days</td></tr>
-<tr><td>The linked YouTube channel: name, ID, number of subscribers and videos</td><td>Checking that the right channel is linked</td><td>As long as the channel is linked</td></tr>
+<tr><td>The linked YouTube channel: name, ID, number of subscribers and videos</td><td>Checking that the right channel is linked</td><td>As long as the channel is linked. If the permission is withdrawn or cannot be confirmed for 25 days, it is deleted</td></tr>
 <tr><td>The user's own YouTube videos: title, date, privacy status, views, engaged views, likes, comments, shares, subscribers gained, watch time, retention</td><td>Showing the results</td><td>As long as the channel is linked and the video exists</td></tr>
 <tr><td>The linked TikTok account: display name and ID</td><td>Checking that the right account is linked</td><td>As long as the account is linked</td></tr>
 <tr><td>The user's own public TikTok videos: title, date, address, views, likes, comments, shares</td><td>Showing the results</td><td>As long as the account is linked and the video exists</td></tr>
-<tr><td>Access and refresh tokens, API key, app credentials</td><td>Contact with the platform</td><td>Until the user removes them</td></tr>
-<tr><td>A list of prepared and sent uploads: texts, file fingerprint, status, address of the video</td><td>Preventing double uploads and proving the approval</td><td>Until the owner deletes the database</td></tr>
+<tr><td>Access and refresh tokens, API key, app credentials</td><td>Contact with the platform</td><td>Sign-ins: until the account is unlinked, or 25 days after the permission ended. API key and app credentials: until the user removes them</td></tr>
+<tr><td>A list of prepared and sent videos: the user's own texts, file fingerprint, status, and the time it was sent</td><td>Preventing double uploads and proving the approval</td><td>Until the owner deletes the database. The address and ID that the platform gave to a video, and the channel ID, are deleted when the account is unlinked</td></tr>
+<tr><td>Texts of the assistant on the computer that were written after it had read figures of an account: chat, notes, reasons for an idea</td><td>Answering questions of the user</td><td>Chat about figures: at most 29 days. All of it is deleted when the account is unlinked</td></tr>
+<tr><td>Logs of tasks and conversations of the assistant</td><td>Finding faults</td><td>Logs of tasks: at most 30 days. Conversations: at most 29 days</td></tr>
 </tbody></table></div>
 <p>Passwords are never asked for or stored. The program does not collect data about viewers: the figures it reads are totals.</p>
 <h2>Where it is stored</h2>
-<p>Everything is stored on the user's own computer. Tokens and keys are encrypted with Windows data protection. A daily backup of the database is kept on the same computer; the latest 14 are kept. Public data of YouTube videos of others is left out of these backups.</p>
+<p>Everything is stored on the user's own computer. Tokens and keys are encrypted with Windows data protection. A daily backup of the database is kept on the same computer; the latest 14 are kept. Public data of YouTube videos of others, figures of linked accounts and texts of the assistant about such figures are left out of these backups. The addresses and IDs of videos that were sent are in them. Before a new version of the program changes the database, a complete copy is made; the program cleans those copies too when an account is unlinked.</p>
 <h2>Who receives data</h2>
-<p>Nobody other than the platform itself. The program sends requests to Google/YouTube and TikTok, and sends a video and its texts to a platform only after the user has approved that upload. It also reads Google Trends and Wikipedia, without any account. Data is not sold, not shared with others, not used for advertising and not used to train models. Results of a linked account may be read by the language model that runs on the same computer, to answer questions of the user; they are not sent to an online model.</p>
+<p>Nobody other than the platform itself. The program sends requests to Google/YouTube and TikTok, and can send a video and its texts to YouTube only, after the user has approved that one upload. It cannot send videos to TikTok. It also reads Google Trends and Wikipedia, without any account. Data is not sold, not shared with others, not used for advertising and not used to train models. Results of a linked account may be read by the language model that runs on the same computer, to answer questions of the user; they are not sent to an online model.</p>
 <h2>Stopping and deleting</h2>
-<p>The program has a button that revokes the access and deletes the stored data of that account, also from the daily backups. Access can also be withdrawn at <a href="https://security.google.com/settings/security/permissions">Google's security settings page</a>, or in the TikTok app under Settings and privacy, Security and permissions, Apps and services permissions. If access ends that way, the program deletes the figures of that account within 30 days. The steps are on the page <a href="data-deletion.html">Data deletion</a>.</p>
+<p>The program has a button that revokes the access and deletes the stored data of that account, also from the backups in its own backup folder. Access can also be withdrawn at <a href="https://security.google.com/settings/security/permissions">Google's security settings page</a>, or in the TikTok app under Settings and privacy, Security and permissions, Apps and services permissions. The program checks every day that it runs whether the permission still exists. If it has ended, the program stops reading at once and deletes the sign-in and the data of that account after 25 days, unless the user links the account again. The steps are on the page <a href="data-deletion.html">Data deletion</a>.</p>
 <h2>This website</h2>
 <p>This website sets no cookies, uses no analytics and loads nothing from other websites. It is hosted by GitHub Pages. GitHub records the IP address of visitors for security; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
 <h2>Children</h2>
@@ -42,7 +44,7 @@
 <h2>Changes</h2>
 <p>When the program starts to use data in another way, this page changes first and the date at the top is updated.</p>
 </main>
-<footer><p>AI Content Studio is a personal, non-commercial project. It is not affiliated with, endorsed by or sponsored by YouTube, Google, TikTok or GitHub.</p>
+<footer><p>AI Content Studio is a program for private use by its owner and is not offered to others. It is not affiliated with, endorsed by or sponsored by YouTube, Google, TikTok or GitHub.</p>
 <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="data-deletion.html">Data deletion</a> · <a href="contact.html">Contact</a></p></footer>
 </body>
 </html>

@@ -1,6 +1,6 @@
 # AI Content Studio: website
 
-Information website of AI Content Studio, a personal and non-commercial program that runs on one computer. The program itself is not in this repository.
+Information website of AI Content Studio, a program that its owner uses on one computer and that is not offered to others. The program itself is not in this repository.
 
 - Seven static pages, one style sheet, no scripts, no cookies, nothing from other websites.
 - `assets/logo-1024.png` is an original logo, made for this project.

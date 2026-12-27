@@ -12,7 +12,7 @@
 <header><a class="brand" href="index.html"><img src="assets/logo-96.png" width="40" height="40" alt="">AI Content Studio</a><nav aria-label="Main"><a href="index.html">Home</a><a href="features.html" aria-current="page">Features</a><a href="documentation.html">Documentation</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="data-deletion.html">Data deletion</a><a href="contact.html">Contact</a></nav></header>
 <main>
 <h1>Features</h1>
-<p class="lead">This page describes what is built. Some parts work only after the owner has linked an account.</p>
+<p class="lead">This page describes what is built. Some parts work only after the owner has linked an account. Linking and uploading are switched off at this moment, until a security review of the program is finished.</p>
 <h2>Research</h2>
 <p>Every two hours the program reads Google Trends and Wikipedia page views and gives subjects a score with a fixed formula. Public YouTube videos, found with the YouTube Data API, are listed separately with their original figures. They are not mixed into that score.</p>
 <figure><img src="assets/screen-trends.jpg" width="1190" height="702" alt="Two lists of subjects with their source, the measured change and a score" loading="lazy"><figcaption>Subjects for the two channels, measured with Google Trends and Wikipedia.</figcaption></figure>
@@ -23,17 +23,17 @@
 <p>Approving a video does not send it anywhere. For every platform there is a second step that shows the account, the channel ID, the file and its fingerprint, the title, the description, the visibility and the time. If anything changes afterwards, the approval ends.</p>
 <figure><img src="assets/screen-confirm.jpg" width="852" height="800" alt="Dialog with the account, file, SHA-256, title, description, audience setting and visibility of an upload, and a button to send exactly this" loading="lazy"><figcaption>The approval of one upload, shown with a demonstration account.</figcaption></figure>
 <div class="table"><table><thead><tr><th>Platform</th><th>What the program does</th><th>Status</th></tr></thead><tbody>
-<tr><td>YouTube, research</td><td>Public videos, at most 80 searches a day</td><td>Built; needs the owner's API key</td></tr>
-<tr><td>YouTube, own channels</td><td>Figures and viewer retention, read-only</td><td>Built; needs the owner's sign-in</td></tr>
-<tr><td>YouTube, upload</td><td>After approval; the first upload of a channel can only be private</td><td>Built; needs a separate permission</td></tr>
-<tr><td>TikTok, own videos</td><td>Views, likes, comments and shares through the Display API</td><td>Built for the TikTok Sandbox (test environment) only</td></tr>
+<tr><td>YouTube, research</td><td>Public videos, at most 80 searches a day</td><td>Built; switched off for now</td></tr>
+<tr><td>YouTube, own channels</td><td>Figures and viewer retention, read-only</td><td>Built; switched off for now</td></tr>
+<tr><td>YouTube, upload</td><td>After approval; the first upload of a channel can only be private</td><td>Built; switched off for now, nothing has been uploaded</td></tr>
+<tr><td>TikTok, own videos</td><td>Views, likes, comments and shares through the Display API</td><td>Built for the TikTok Sandbox (test environment) only, read-only; switched off for now</td></tr>
 <tr><td>TikTok, posting</td><td>Prepares a folder with the video, caption, hashtags, cover and a checklist. The owner posts it by hand</td><td>Works</td></tr>
 </tbody></table></div>
-<p>Posting directly to TikTok is not part of this program.</p>
+<p>The program has no function to send a video to TikTok, not directly and not as a draft. No app has been submitted to TikTok for review.</p>
 <h2>Assistant with limits</h2>
 <p>The owner can give orders in ordinary Dutch. The assistant can only use a short list of functions. It cannot approve or publish videos, read keys, sign in or change settings.</p>
 </main>
-<footer><p>AI Content Studio is a personal, non-commercial project. It is not affiliated with, endorsed by or sponsored by YouTube, Google, TikTok or GitHub.</p>
+<footer><p>AI Content Studio is a program for private use by its owner and is not offered to others. It is not affiliated with, endorsed by or sponsored by YouTube, Google, TikTok or GitHub.</p>
 <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="data-deletion.html">Data deletion</a> · <a href="contact.html">Contact</a></p></footer>
 </body>
 </html>

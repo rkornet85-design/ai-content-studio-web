@@ -15,6 +15,7 @@
 <h2>How it is built</h2>
 <p>The program runs on one Windows computer with a graphics card. Its screen is a web page at <code>127.0.0.1</code>, which can only be opened on that computer. The database, the videos and the language model are on the same computer. There is no server on the internet; this website is only information.</p>
 <h2>Linking an account</h2>
+<p>Linking is switched off until a security review of the program is finished. After that it works like this:</p>
 <ol>
 <li>The owner chooses a channel in the program and presses the button to link it.</li>
 <li>The sign-in page of Google or TikTok opens in the browser. The password is typed there and never reaches the program.</li>
@@ -28,9 +29,8 @@
 <tr><td><code>youtube.upload</code></td><td>Uploading a video that the owner has approved. Requested separately, only when the owner wants it</td></tr>
 <tr><td><code>user.info.basic</code></td><td>Display name and ID of the TikTok account, to check that the right account is linked</td></tr>
 <tr><td><code>video.list</code></td><td>The owner's own public TikTok videos with views, likes, comments and shares</td></tr>
-<tr><td><code>video.upload</code></td><td>Optional test in the TikTok Sandbox: sending a draft to the owner's own inbox. Switched off by default</td></tr>
 </tbody></table></div>
-<p>The TikTok permission <code>video.publish</code> is never requested.</p>
+<p>These two TikTok permissions are used in the Sandbox (test environment) only. The permissions <code>video.upload</code> and <code>video.publish</code> are never requested, and a sign-in that contains them is refused. No app has been submitted to TikTok for review.</p>
 <h2>Figures</h2>
 <p>Figures are shown as the platform gives them, with the time of measurement. When a platform does not give a figure, the program shows a dash and not a zero. Own videos are measured about 1, 6, 24 and 72 hours after publication and less often after that.</p>
 <h2>Security</h2>
@@ -38,12 +38,12 @@
 <li>Keys and sign-ins are encrypted with Windows data protection (DPAPI) and stored one per file.</li>
 <li>Only official addresses of the platforms can be contacted, always with an encrypted connection.</li>
 <li>Keys and codes are removed from logs and messages before these are stored.</li>
-<li>An upload that was interrupted gets the status “uncertain”. The program never sends it a second time by itself.</li>
+<li>An upload that was interrupted gets the status “uncertain”. The program never sends it a second time: it can only be finished in the same upload session, or closed.</li>
 </ul>
 <h2>Removing a link</h2>
 <p>See <a href="data-deletion.html">Data deletion</a>.</p>
 </main>
-<footer><p>AI Content Studio is a personal, non-commercial project. It is not affiliated with, endorsed by or sponsored by YouTube, Google, TikTok or GitHub.</p>
+<footer><p>AI Content Studio is a program for private use by its owner and is not offered to others. It is not affiliated with, endorsed by or sponsored by YouTube, Google, TikTok or GitHub.</p>
 <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="data-deletion.html">Data deletion</a> · <a href="contact.html">Contact</a></p></footer>
 </body>
 </html>

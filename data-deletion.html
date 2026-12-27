@@ -23,22 +23,26 @@
 <ul>
 <li>it asks the platform to revoke the access;</li>
 <li>it deletes the stored tokens;</li>
+<li>it withdraws approvals that were still open for that account;</li>
 <li>it deletes the videos, figures and retention data of that account from the database;</li>
-<li>it deletes the same data from the daily backups.</li>
+<li>it deletes the texts that its assistant wrote after reading those figures, the logs of the tasks that read them, and the conversations of the assistant since then. The conversations are deleted as soon as the assistant is not busy, normally within a minute;</li>
+<li>it deletes the platform's IDs and addresses from the list of sent videos;</li>
+<li>it does the same in every copy of the database in its own backup folder.</li>
 </ul>
 <p>If the platform cannot be reached, the data on the computer is deleted anyway and the program tells you to withdraw the access yourself, as described below.</p>
 <h2>What stays</h2>
-<p>The list of prepared and sent uploads stays, because it prevents double uploads. It holds only texts and file details of the user's own videos. Videos that are already online stay on the platform; delete them there. Copies that the user made elsewhere are not changed by the program.</p>
+<p>The list of prepared and sent videos stays, because it prevents double uploads: the user's own texts, the file fingerprint, and that and when a video was sent. A link that the user typed in by hand also stays. The user's own ideas and videos stay. Videos that are already online stay on the platform; delete them there.</p>
+<p>Copies that the user made outside the backup folder are not changed by the program. If such a copy is put back later, the program deletes the data of accounts that are no longer linked when it starts.</p>
 <h2>On the platform</h2>
 <ul>
 <li>Google and YouTube: <a href="https://security.google.com/settings/security/permissions">security settings, apps with access to your account</a>.</li>
 <li>TikTok: in the app, Settings and privacy, Security and permissions, Apps and services permissions.</li>
 </ul>
-<p>When access is withdrawn there, the program notices it at the next contact and deletes the figures of that account within 30 days.</p>
+<p>The program checks the permission every day that it runs. After a withdrawal it reads nothing more, and after 25 days it deletes everything of that account in the way described above. The button in the program does it at once.</p>
 <h2>Help</h2>
 <p>Questions can be sent through the <a href="contact.html">contact page</a>.</p>
 </main>
-<footer><p>AI Content Studio is a personal, non-commercial project. It is not affiliated with, endorsed by or sponsored by YouTube, Google, TikTok or GitHub.</p>
+<footer><p>AI Content Studio is a program for private use by its owner and is not offered to others. It is not affiliated with, endorsed by or sponsored by YouTube, Google, TikTok or GitHub.</p>
 <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="data-deletion.html">Data deletion</a> · <a href="contact.html">Contact</a></p></footer>
 </body>
 </html>
